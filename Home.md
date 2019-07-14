@@ -6,8 +6,9 @@
 * Convert from MySQL/Maria DB results to MongoDB, basic inserts.
 * Implement large data set conversions via export and import capabilities of
   MySQL/Maria and MongoDB
-* Implement MySQL/Maria DB Schema structures directly into JSON Mongo DB.
-* Implement JSON Mongo DB Schemas to MySQL/Maria DB.
-* Optimize conversions for speed.
+* Implement MySQL/Maria DB Schema structure mapping into similar/custom Mongo JSON schemas.
+* Implement JSON Mongo DB Schema mapping to similar MySQL/Maria DB.
+* Implement fast exporting of MongoDB and MySQL databases to CVS.
+* Optimize code for fast execution.
 
 
