@@ -1,7 +1,9 @@
 <img align="right" width="200" height="200" 
   src="https://github.com/planckbit/DataFleaker/blob/master/images/datafleaker.png">
-<h1>DataFleaker Prototype RoadMap</h1>
-  
+<h1>DataFleaker Prototype RoadMap...</h1>
+
+<h2>Initial Roadmap</h2>
+
 * Convert from MySQL/Maria DB results to MongoDB, basic inserts.
 * Implement large data set conversions via export and import capabilities of
   MySQL/Maria and MongoDB
