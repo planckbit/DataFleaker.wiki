@@ -1,6 +1,6 @@
 <h1>DataFleaker RoadMap</h1>
 <p align="center">
-  <img width="200" height="200" src="../images/datafleaker.png">
+  <img width="200" height="200" src="../..images/datafleaker.png">
 </p>
 
 * Convert from MySQL/Maria DB results to MongoDB, basic inserts.
