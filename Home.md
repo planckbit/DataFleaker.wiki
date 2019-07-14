@@ -1,4 +1,4 @@
-<h1>DataFleaker RoadMap</h1>
+<h1>DataFleaker Prototype RoadMap</h1>
 <p align="center">
   <img width="200" height="200" src="https://github.com/planckbit/DataFleaker/blob/master/images/datafleaker.png">
 </p>
