@@ -1,7 +1,8 @@
 <h1>DataFleaker RoadMap</h1>
-![DataFleaker](<img width="200" height="200" src="images/datafleaker.png">)
-
- Convert from MySQL/Maria DB results to MongoDB, basic inserts.
+<p align="center">
+  <img width="200" height="200" src="images/datafleaker.png">
+</p>
+* Convert from MySQL/Maria DB results to MongoDB, basic inserts.
 * Implement large data set conversions vi export and import capabilities of
   MySQL/Maria DB.1. * * 
 * Implement MySQL/Maria DB Schema structures directly into JSON Mongo DB.
