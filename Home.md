@@ -4,18 +4,20 @@
 
 <h3>Initial Roadmap</h3>
 
-* Get Initial prototype Class frame implemented.
-* Implement initial SQL test cases for testing Class implementations.
+* Get Initial class framework implemented.
+* Implement initial SQL test cases for testing framework.
 * Implement initial example usage.
-* Convert from Mongo DB results to MySQL/MariaDB, use basic SQL operations(insert, create, etc).
-* Get travis-ci build/past failure working.
-* Get Cover-all working.
-* Convert from MySQL/Maria DB results to MongoDB, use SQL inserts.
+* Convert basic Mongo DB query results to MySQL/MariaDB with JSON type.
+  use basic SQL operations(insert, create, etc) for initial implementation.
+* Get travis-ci build integration working.
+* Get cover-all integration working.
+* Convert MySQL/Maria DB basic query results to MongoDB JSON format.
+  Need to figure out mappings between NoSQL and RDMS.
 * Implement large data set conversions via export and import capabilities of
-  MySQL/Maria and MongoDB
-* Implement MySQL/Maria DB Schema structure mapping into similar/custom Mongo JSON schemas.
+  MySQL/Maria and MongoDB.  
+* Implement MySQL/Maria DB Schema structure mapping into similar/custom Mongo JSON.
 * Implement JSON Mongo DB Schema mapping to similar MySQL/Maria DB.
-* Implement fast exporting of MongoDB and MySQL databases to CVS.
+* Implement fast exporting of MongoDB and MySQL/Maria databases to CSV.
 * Optimize code for fast execution.
 
 
