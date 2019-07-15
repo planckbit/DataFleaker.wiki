@@ -5,7 +5,9 @@
 <h3>Initial Roadmap</h3>
 
 * Get Initial prototype Class frame implemented.
-* Convert from Mongo DB results to MySQL/MariaDB, use SQL inserts.
+* Implement initial SQL test cases for testing Class implementations.
+* Implement initial example usage.
+* Convert from Mongo DB results to MySQL/MariaDB, use basic SQL operations(insert, create, etc).
 * Get travis-ci build/past failure working.
 * Get Cover-all working.
 * Convert from MySQL/Maria DB results to MongoDB, use SQL inserts.
