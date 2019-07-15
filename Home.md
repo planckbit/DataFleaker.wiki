@@ -3,8 +3,11 @@
 <h1>DataFleaker Prototype RoadMap...</h1>
 
 <h2>Initial Roadmap</h2>
-
-* Convert from MySQL/Maria DB results to MongoDB, basic inserts.
+* Get Initial prototype Class frame implemented.
+* Convert from Mongo DB results to MySQL/MariaDB, use SQL inserts.
+* Get travis-ci build/past failure working.
+* Get Cover-all working.
+* Convert from MySQL/Maria DB results to MongoDB, use SQL inserts.
 * Implement large data set conversions via export and import capabilities of
   MySQL/Maria and MongoDB
 * Implement MySQL/Maria DB Schema structure mapping into similar/custom Mongo JSON schemas.
