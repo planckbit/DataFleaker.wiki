@@ -19,5 +19,6 @@
 * Implement JSON Mongo DB Schema mapping to similar MySQL/Maria DB.
 * Implement fast exporting of MongoDB and MySQL/Maria databases to CSV.
 * Optimize code for fast execution.
+* Create pip package and publish.
 
 
