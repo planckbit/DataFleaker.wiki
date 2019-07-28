@@ -12,13 +12,14 @@
 * Get travis-ci build integration working.
 * Get cover-all integration working.
 * Convert MySQL/Maria DB basic query results to MongoDB JSON format.
-* Figure out mappings between NoSQL and RDMS. 
+* Figure out different possible mappings between NoSQL and RDMS and vice versa. 
 * Implement large data set conversions via export and import capabilities of
   MySQL/Maria and MongoDB.  
 * Implement MySQL/Maria DB Schema structure mapping into similar/custom Mongo JSON.
 * Implement JSON Mongo DB Schema mapping to similar MySQL/Maria DB.
 * Implement fast exporting of MongoDB and MySQL/Maria databases to CSV.
 * Optimize code for fast execution.
+* Add new API's to automatically verify/verify validations using MySQL JSON functions.
 * Create pip package and publish.
 
 
