@@ -9,6 +9,7 @@
 * Implement initial example usage.
 * Convert basic Mongo DB query results to MySQL/MariaDB with JSON field type.
   Use basic SQL operations(insert, create, etc) for initial implementation.
+* Add field selection from Mongo DB capability for conversion to MySQL/Maria.
 * Get Travis-ci build integration working.
 * Get cover-all integration working.
 * Convert MySQL/Maria DB basic query results to MongoDB JSON format.
